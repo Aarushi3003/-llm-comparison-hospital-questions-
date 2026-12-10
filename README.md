@@ -3,7 +3,7 @@ Claude vs ChatGPT vs Gemini on a hospital operations question, scored with a rel
 # 🤖 Which AI Should a Hospital Trust? Claude vs. ChatGPT vs. Gemini
 
 **Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School | Day 1  
-**Author:** `[Your Name]` | `[Month Year]`
+**Author:** `[Aarushi]` | `[December]`
 
 ## 🏥 The Problem
 
